@@ -3,11 +3,11 @@
   - À l'installation, il range tout le jeu et les polices dans le cache.
   - Ensuite, le jeu s'ouvre toujours depuis le cache.
   - Quand une nouvelle version est en ligne, il la télécharge en arrière-plan : elle s'affiche à l'ouverture suivante.
-  « npm run build » remplace 0431abcec4 par une empreinte des fichiers (voir vite.config.js).
+  « npm run build » remplace a57572dd65 par une empreinte des fichiers (voir vite.config.js).
   La sauvegarde (localStorage) n'est jamais touchée ici.
 */
 var PREFIXE = "combat-des-animaux-";
-var CACHE_JEU = PREFIXE + "jeu-0431abcec4";
+var CACHE_JEU = PREFIXE + "jeu-a57572dd65";
 var CACHE_POLICES = PREFIXE + "polices";
 var FICHIERS = ["index.html", "manifest.webmanifest", "icone-192.png", "icone-512.png", "icone-ronde-512.png", "icone-iphone-180.png"];
 
